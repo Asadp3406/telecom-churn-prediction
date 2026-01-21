@@ -13,10 +13,13 @@ env/
 .env
 
 # Data
-*.csv
 *.xlsx
-# Keep the main data file if it's small enough, otherwise ignore it
-# WA_Fn-UseC_-Telco-Customer-Churn.csv
+# We want to track the main CSV
+!WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# Archives (ignore these)
+archive (4)/
+*.zip
 
 # IDEs
 .vscode/
